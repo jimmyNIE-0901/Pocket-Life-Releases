@@ -1,0 +1,9 @@
+{
+  "format": "PocketLifeReleaseProbe",
+  "schema": 1,
+  "channel": "release-probe",
+  "path": "probe-payload.txt",
+  "bytes": 37,
+  "sha256": "b5de3da8d7732185a2d98f33c19dcf8a579fab75ef64c1cfc5aef9cecd425205",
+  "signature": "zjP918Tkxgy4lZIornJMCWGLY/nQPqGwGuhNJWzv21C9xAzv4rdV5Dmvv7XnVaAtWwgIpBVrvoHTJZ/uPk5K+g=="
+}
