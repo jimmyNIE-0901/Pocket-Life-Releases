@@ -1,0 +1,34 @@
+{
+  "format": "PocketLifeRelease",
+  "schema": 3,
+  "channel": "release-candidate",
+  "version": "2.19.0-preview.3.8.4.4",
+  "sequence": 3,
+  "minLauncher": 3,
+  "dataSchema": 1,
+  "notes": [
+    "精简软件更新与系统设置界面。",
+    "取消正常启动弹窗，保留安全确认及异常提示。",
+    "工程模式集中显示发布信息。"
+  ],
+  "bytes": 4261984,
+  "sha256": "a4eb5773f8823d8813efef0fd94c27b3de9e10efc32de8f6253fd681e224f566",
+  "parts": [
+    [
+      "core-68755835659c0dde4e40f0981e70300695e02b2cfeea8f90df843a6f20c9328c.js",
+      3082825,
+      "68755835659c0dde4e40f0981e70300695e02b2cfeea8f90df843a6f20c9328c"
+    ],
+    [
+      "shop-assets-d999b9c259eeca64.json",
+      1142862,
+      "d999b9c259eeca647219b53c6dd27a6f00ee11d57732d622a3219f2bb2ddf71e"
+    ],
+    [
+      "theme-assets-a6dba693b7b3cf29.json",
+      36425,
+      "a6dba693b7b3cf2956ed29c3dc750dccd20d91c53d51d7bc13d3a81adf99e6a9"
+    ]
+  ],
+  "signature": "hRgH1dIiNa5S4WKSlwYeDrB0H+qgkm5cfXXc9g/qhk1Pvf8psNyK+8sQ/OenaEaSbsvjLqRLwh5pKdAF3TY7yA=="
+}
