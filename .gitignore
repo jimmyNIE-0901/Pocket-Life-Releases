@@ -1,0 +1,10 @@
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+/private/
+/backups/
+PocketLife*Backup*.json
+*.json.gz
