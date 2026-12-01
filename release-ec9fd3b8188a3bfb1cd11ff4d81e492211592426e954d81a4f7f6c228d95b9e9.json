@@ -1,0 +1,33 @@
+{
+  "format": "PocketLifeRelease",
+  "schema": 3,
+  "channel": "release-candidate",
+  "version": "2.19.0-preview.3.8.4.3.2",
+  "sequence": 2,
+  "minLauncher": 3,
+  "dataSchema": 1,
+  "notes": [
+    "通用发布协议在线升级验证。",
+    "与当前候选版使用相同存档格式。"
+  ],
+  "bytes": 4262431,
+  "sha256": "ec9fd3b8188a3bfb1cd11ff4d81e492211592426e954d81a4f7f6c228d95b9e9",
+  "parts": [
+    [
+      "core-4ae152fab3e49c17d1e8afe39f196c7203c3fb71c9d2b7c4d0aa173457a3bbc6.js",
+      3083272,
+      "4ae152fab3e49c17d1e8afe39f196c7203c3fb71c9d2b7c4d0aa173457a3bbc6"
+    ],
+    [
+      "shop-assets-d999b9c259eeca64.json",
+      1142862,
+      "d999b9c259eeca647219b53c6dd27a6f00ee11d57732d622a3219f2bb2ddf71e"
+    ],
+    [
+      "theme-assets-a6dba693b7b3cf29.json",
+      36425,
+      "a6dba693b7b3cf2956ed29c3dc750dccd20d91c53d51d7bc13d3a81adf99e6a9"
+    ]
+  ],
+  "signature": "cABWbgkqdr6RAWZwJ4+Qwu1GipeDm3PeI7vI8Bbpv4NP4ECsIkn5hmsOmcXtEc09u5PjeOasATkAXJM5sGnq+Q=="
+}
