@@ -1,0 +1,14 @@
+{
+  "format": "PocketLifeReleaseCandidate",
+  "schema": 2,
+  "channel": "release-candidate",
+  "version": "2.19.0-preview.3.8.4.2.1",
+  "notes": [
+    "正式渠道更新验证。",
+    "与初始候选版使用相同存档格式。"
+  ],
+  "path": "/rc-3842-candidate.js",
+  "bytes": 4263766,
+  "sha256": "9947c5fc84e0994fb4735406dedda3b14e623033a9f4b4fba1f90cba4690ca00",
+  "signature": "IJ7y7TW6tQDkEcsAnebYBMBNME+RNTYzVjD1hioUBBiIJbor8k/B0AB9jqSgpy/NAByIMWNyHy7EZnn6BVUQJg=="
+}
