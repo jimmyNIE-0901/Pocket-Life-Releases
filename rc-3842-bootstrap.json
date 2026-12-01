@@ -1,0 +1,13 @@
+{
+  "format": "PocketLifeReleaseCandidate",
+  "schema": 2,
+  "channel": "release-candidate",
+  "version": "2.19.0-preview.3.8.4.2",
+  "notes": [
+    "正式 HTTPS 发布候选版。"
+  ],
+  "path": "/rc-3842-candidate.js",
+  "bytes": 4263756,
+  "sha256": "22fe3fe3c17dc4c3f1b2a2961566fc08cf03b999becd9d8152c25020b07c51b6",
+  "signature": "PBYDjFP1nF6Y4zBXVPAD4I8dbInR/MWMQRqpDtagZbIO/FRKvpiyHI7P30S3u3u0tMVBTH4ak/EO9zTz8NR5nw=="
+}
