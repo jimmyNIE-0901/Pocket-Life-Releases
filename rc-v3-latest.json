@@ -2,21 +2,22 @@
   "format": "PocketLifeRelease",
   "schema": 3,
   "channel": "release-candidate",
-  "version": "2.19.0-preview.3.8.4.3.2",
-  "sequence": 2,
+  "version": "2.19.0-preview.3.8.4.4",
+  "sequence": 3,
   "minLauncher": 3,
   "dataSchema": 1,
   "notes": [
-    "通用发布协议在线升级验证。",
-    "与当前候选版使用相同存档格式。"
+    "精简软件更新与系统设置界面。",
+    "取消正常启动弹窗，保留安全确认及异常提示。",
+    "工程模式集中显示发布信息。"
   ],
-  "bytes": 4262431,
-  "sha256": "ec9fd3b8188a3bfb1cd11ff4d81e492211592426e954d81a4f7f6c228d95b9e9",
+  "bytes": 4261984,
+  "sha256": "a4eb5773f8823d8813efef0fd94c27b3de9e10efc32de8f6253fd681e224f566",
   "parts": [
     [
-      "core-4ae152fab3e49c17d1e8afe39f196c7203c3fb71c9d2b7c4d0aa173457a3bbc6.js",
-      3083272,
-      "4ae152fab3e49c17d1e8afe39f196c7203c3fb71c9d2b7c4d0aa173457a3bbc6"
+      "core-68755835659c0dde4e40f0981e70300695e02b2cfeea8f90df843a6f20c9328c.js",
+      3082825,
+      "68755835659c0dde4e40f0981e70300695e02b2cfeea8f90df843a6f20c9328c"
     ],
     [
       "shop-assets-d999b9c259eeca64.json",
@@ -29,5 +30,5 @@
       "a6dba693b7b3cf2956ed29c3dc750dccd20d91c53d51d7bc13d3a81adf99e6a9"
     ]
   ],
-  "signature": "cABWbgkqdr6RAWZwJ4+Qwu1GipeDm3PeI7vI8Bbpv4NP4ECsIkn5hmsOmcXtEc09u5PjeOasATkAXJM5sGnq+Q=="
+  "signature": "hRgH1dIiNa5S4WKSlwYeDrB0H+qgkm5cfXXc9g/qhk1Pvf8psNyK+8sQ/OenaEaSbsvjLqRLwh5pKdAF3TY7yA=="
 }
